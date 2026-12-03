@@ -180,7 +180,3 @@ Thinking and process skills, not code-specific.
 Every skill is one directory with a `SKILL.md` (YAML frontmatter: `name`, `description`) plus optional `references/` (progressive-disclosure depth) and `scripts/` (deterministic helpers). Skills live under `skills/<category>/<name>/`.
 
 See [CONTEXT.md](./CONTEXT.md) for the design philosophy and [AGENTS.md](./AGENTS.md) for how to add or evolve one (`CLAUDE.md` just imports it).
-
-## License
-
-[MIT](./LICENSE) © 2026 Neal Meyer
